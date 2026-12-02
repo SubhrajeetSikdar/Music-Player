@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pro-music-player"
+version = "2.1.0"
+description = "A feature-rich desktop music player (Tkinter + Pygame) with Spotify remote control, Apple Music search and URL playback."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["music-player", "tkinter", "pygame", "spotify", "desktop"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+dependencies = ["pygame>=2.1", "mutagen>=1.45", "pillow>=9.0"]
+
+[project.optional-dependencies]
+online = ["spotipy>=2.23", "pyjwt>=2.4", "cryptography>=38.0"]
+dnd = ["tkinterdnd2>=0.3"]
+all = ["spotipy>=2.23", "pyjwt>=2.4", "cryptography>=38.0", "tkinterdnd2>=0.3"]
+
+[project.scripts]
+pro-music-player = "pro_music_player.app:main"
+
+[tool.setuptools]
+packages = ["pro_music_player"]

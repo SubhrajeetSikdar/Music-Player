@@ -1,0 +1,12 @@
+# Core
+pygame>=2.1
+mutagen>=1.45
+pillow>=9.0
+
+# Online features (Spotify remote control, Apple Music)
+spotipy>=2.23
+pyjwt>=2.4
+cryptography>=38.0
+
+# Optional: drag & drop files/folders onto the window
+# tkinterdnd2>=0.3
